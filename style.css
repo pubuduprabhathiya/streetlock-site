@@ -1,0 +1,70 @@
+/* Streetlock site: paper and ink from the game's palette (Game/Palette.cs). System fonts, nothing loaded from elsewhere. */
+:root {
+  --paper: #efece3;
+  --card: #ffffff;
+  --ink: #1e2a3d;
+  --muted: #5d6675;
+  --rule: #d6cdb9;
+  --link: #2457c5;
+  --accent: #f0641e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141b27;
+    --card: #1e2a3d;
+    --ink: #efece3;
+    --muted: #b3b8c2;
+    --rule: #33415a;
+    --link: #8fb0f5;
+    --accent: #f58a52;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.stripe {
+  height: 0.5rem;
+  background: repeating-linear-gradient(135deg, var(--accent) 0 12px, #ffffff 12px 24px);
+  border-bottom: 2px solid var(--ink);
+}
+
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 0.25rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+
+.meta { color: var(--muted); margin: 0 0 1.5rem; }
+
+a { color: var(--link); text-underline-offset: 0.15em; }
+
+ul { padding-left: 1.25rem; }
+li { margin: 0.25rem 0; }
+
+.card {
+  background: var(--card);
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.links { list-style: none; padding: 0; }
+.links.card { padding: 1rem 1.25rem; }
+.links li { margin: 0.5rem 0; font-size: 1.125rem; }
+
+footer { color: var(--muted); font-size: 0.9rem; margin-top: 2.5rem; }
