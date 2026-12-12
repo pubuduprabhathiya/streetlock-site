@@ -12,7 +12,7 @@
   <main>
     <p><a href="index.html">Streetlock</a></p>
     <h1>Privacy policy</h1>
-    <p class="meta">Effective 29 November 2026</p>
+    <p class="meta">Effective 12 December 2026</p>
 
     <p>Streetlock: Zombie Map Puzzle (“Streetlock”, “the game”) is made by HVPubudu, an independent developer. This page explains what the game keeps on your phone, what it sends, and how to turn that off. It covers the Android game from Google Play.</p>
 
@@ -49,30 +49,36 @@
       <li>No contacts, photos or files.</li>
       <li>No precise or GPS location. The game never asks for your location; its maps are built in.</li>
       <li>No Advertising ID. The game turns off Advertising ID collection and removes the Advertising ID permission from the app.</li>
-      <li>No payments.</li>
+      <li>No card or bank details. Google Play handles every payment; we never see your card or bank details.</li>
     </ul>
 
     <h2>6. Who handles the data</h2>
-    <p>Google processes play stats and crash reports for us through Firebase, as a service provider. The data may be stored and processed on Google’s servers outside your country. We don’t sell your data or share it with anyone else.</p>
+    <p>Google processes play stats and crash reports for us through Firebase, as a service provider. Google Play handles purchases (see section 11). Unity Technologies runs the ad service (Unity LevelPlay) and the in-game purchase code (Unity IAP); Unity and the ad networks it works with handle ad data under their own privacy policies. The data may be stored and processed outside your country. We don’t sell your data, and apart from Google and Unity as described on this page, we don’t share it with anyone.</p>
     <ul>
       <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
       <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
       <li><a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a></li>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a></li>
     </ul>
 
     <h2>7. How long it is kept</h2>
     <ul>
       <li>Play stats: kept for up to 14 months after you last play, then deleted automatically. Totals that can’t identify you (for example, how many players finished a level) may be kept longer.</li>
       <li>Crash reports: 90 days.</li>
+      <li>Ad and purchase data held by Unity: kept under Unity’s privacy policy.</li>
+      <li>Purchase records Google Play gives us: kept as long as we need them for refunds, tax and accounting.</li>
     </ul>
 
     <h2>8. How the data is protected</h2>
-    <p>Play stats and crash reports travel to Google over an encrypted connection (HTTPS) and are stored on Google’s servers under Google’s security practices. Only the developer can see them, in the Firebase console, behind a Google account sign-in.</p>
+    <p>Play stats and crash reports travel to Google over an encrypted connection (HTTPS) and are stored on Google’s servers under Google’s security practices. Only the developer can see them, in the Firebase console, behind a Google account sign-in. Unity’s ad and purchase code also sends its data over encrypted connections.</p>
 
     <h2>9. Your choices</h2>
     <ul>
       <li>Turn play stats off at <strong>Settings › PRIVACY › Share play stats</strong>.</li>
+      <li>Ads are your choice: one plays only when you tap <strong>Ad</strong> on the Hint button.</li>
+      <li>Buy the Full Game: the ad service no longer starts at all.</li>
       <li>Uninstall the game: it stops collecting, and a new install normally gets new random IDs.</li>
+      <li>To ask Unity about, or delete, the ad data it holds, use the choices in Unity’s privacy policy (linked in section 6).</li>
       <li>Ask us a question, or ask us to delete your data: email <a href="mailto:hvppubudu@gmail.com">hvppubudu@gmail.com</a>. Play stats and crash reports are linked to random IDs, not to your name, so we usually can’t pick out one player’s data. If we can find yours from what you tell us (roughly when you played, and your device model), we delete it; otherwise it is deleted automatically after the times above.</li>
     </ul>
 
@@ -80,7 +86,14 @@
     <p>Streetlock is for players aged 13 and up. It is not directed at children under 13, and we don’t knowingly collect data from them. If you think a child under 13 has sent us data, email us and we will delete whatever we can find; the rest is deleted after the times above.</p>
 
     <h2>11. Ads and purchases</h2>
-    <p>There are no ads and no purchases in the game today. If we add them, we will update this page before they arrive, and the game will ask for your consent where the law requires it.</p>
+    <h3>Ads (Unity LevelPlay)</h3>
+    <p>The game has one kind of ad: a video you can choose to watch for an extra hint, when your free hints for a level are used up. There are no ads between levels and no ads you have to watch. Players who own the Full Game never see an ad.</p>
+    <p>For players without the Full Game, the ad service starts when the game opens and loads an ad in the background, so one is ready when you ask. Unity LevelPlay and the ad networks it works with may collect data such as your device model, Android version, language, IP address and the approximate region it shows, device identifiers other than the Advertising ID, and which ads were shown and whether you watched them. They use it to show ads, measure them and prevent fraud.</p>
+    <p>All ads are non-personalized: the game tells the ad service it has no consent for personalized ads and that your data may not be sold, and it gives the ad service no Advertising ID (see section 5). You may still see ads about other apps and games, chosen from things like your region and the game, not from a profile of you.</p>
+    <h3>The Full Game (Google Play)</h3>
+    <p>The Full Game is a one-time purchase that opens every city and gives unlimited hints. Google Play takes the payment; we never see your card or bank details. Google Play gives us a record of the order (such as the order number, product, price, date and country) so we can handle refunds and tax.</p>
+    <p>The in-game purchase code, Unity IAP from Unity Technologies, checks and restores your purchase. It may collect data such as an approximate region, purchase history, device and other identifiers, and diagnostic data about how the purchase code runs.</p>
+    <p>That you own the Full Game is also saved on your phone, with your progress (section 2). <strong>Settings › PURCHASES › Restore purchase</strong> gets it back on a new phone from your Google Play account.</p>
 
     <h2>12. Map data</h2>
     <p>The maps are based on OpenStreetMap: map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the Open Database License. The maps ship inside the game; the game does not use your location.</p>
