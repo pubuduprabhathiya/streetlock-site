@@ -12,7 +12,7 @@
   <main>
     <p><a href="index.html">Streetlock</a></p>
     <h1>Privacy policy</h1>
-    <p class="meta">Effective 12 December 2026</p>
+    <p class="meta">Effective 13 December 2026</p>
 
     <p>Streetlock: Zombie Map Puzzle (“Streetlock”, “the game”) is made by HVPubudu, an independent developer. This page explains what the game keeps on your phone, what it sends, and how to turn that off. It covers the Android game from Google Play.</p>
 
@@ -48,17 +48,18 @@
       <li>No name, email address or phone number, and no account: there is no sign-in.</li>
       <li>No contacts, photos or files.</li>
       <li>No precise or GPS location. The game never asks for your location; its maps are built in.</li>
-      <li>No Advertising ID. The game turns off Advertising ID collection and removes the Advertising ID permission from the app.</li>
+      <li>No Advertising ID in play stats or crash reports: Firebase’s Advertising ID collection is off. (The ad service can read it; see section 11.)</li>
       <li>No card or bank details. Google Play handles every payment; we never see your card or bank details.</li>
     </ul>
 
     <h2>6. Who handles the data</h2>
-    <p>Google processes play stats and crash reports for us through Firebase, as a service provider. Google Play handles purchases (see section 11). Unity Technologies runs the ad service (Unity LevelPlay) and the in-game purchase code (Unity IAP); Unity and the ad networks it works with handle ad data under their own privacy policies. The data may be stored and processed outside your country. We don’t sell your data, and apart from Google and Unity as described on this page, we don’t share it with anyone.</p>
+    <p>Google processes play stats and crash reports for us through Firebase, as a service provider. Google Play handles purchases (see section 11). Unity Technologies runs the ad service (Unity LevelPlay) and the in-game purchase code (Unity IAP); Unity and the ad networks it works with (Unity Ads, Google AdMob from Google, and Meta Audience Network from Meta Platforms) handle ad data under their own privacy policies. The data may be stored and processed outside your country. We don’t sell your data, and apart from Google, Unity and Meta as described on this page, we don’t share it with anyone.</p>
     <ul>
       <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
       <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
       <li><a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a></li>
       <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Game Player and App User Privacy Policy</a></li>
+      <li><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a> (Meta Audience Network)</li>
     </ul>
 
     <h2>7. How long it is kept</h2>
@@ -75,7 +76,9 @@
     <h2>9. Your choices</h2>
     <ul>
       <li>Turn play stats off at <strong>Settings › PRIVACY › Share play stats</strong>.</li>
-      <li>Ads are your choice: one plays only when you tap <strong>Ad</strong> on the Hint button.</li>
+      <li>Video ads are your choice: one plays only when you tap <strong>Ad</strong> on the Hint button.</li>
+      <li>In the European Economic Area, the UK and Switzerland: change your ad consent at <strong>Settings › PRIVACY › Ad privacy choices</strong>.</li>
+      <li>Reset or delete your Advertising ID in Android’s settings (Settings › Privacy › Ads, or Google › Ads).</li>
       <li>Buy the Full Game: the ad service no longer starts at all.</li>
       <li>Uninstall the game: it stops collecting, and a new install normally gets new random IDs.</li>
       <li>To ask Unity about, or delete, the ad data it holds, use the choices in Unity’s privacy policy (linked in section 6).</li>
@@ -87,9 +90,9 @@
 
     <h2>11. Ads and purchases</h2>
     <h3>Ads (Unity LevelPlay)</h3>
-    <p>The game has one kind of ad: a video you can choose to watch for an extra hint, when your free hints for a level are used up. There are no ads between levels and no ads you have to watch. Players who own the Full Game never see an ad.</p>
-    <p>For players without the Full Game, the ad service starts when the game opens and loads an ad in the background, so one is ready when you ask. Unity LevelPlay and the ad networks it works with may collect data such as your device model, Android version, language, IP address and the approximate region it shows, device identifiers other than the Advertising ID, and which ads were shown and whether you watched them. They use it to show ads, measure them and prevent fraud.</p>
-    <p>All ads are non-personalized: the game tells the ad service it has no consent for personalized ads and that your data may not be sold, and it gives the ad service no Advertising ID (see section 5). You may still see ads about other apps and games, chosen from things like your region and the game, not from a profile of you.</p>
+    <p>The game has two kinds of ad. A small banner sits at the bottom of the screen, including while you play. And a video you can choose to watch for an extra hint, when your free hints for a level are used up. There are no full-screen ads between levels and no videos you have to watch. Players who own the Full Game never see an ad.</p>
+    <p>For players without the Full Game, the ad service starts when the game opens, shows the banner and loads a video in the background, so one is ready when you ask. One of the ad networks, Unity Ads, starts its own code when the game opens for every player, including Full Game owners, though it shows them nothing. Unity LevelPlay and the ad networks it works with (Unity Ads, Google AdMob and Meta Audience Network) may collect data such as your device model, Android version, language, IP address and the approximate region it shows, device identifiers including your Advertising ID, and which ads were shown and whether you watched them. They use it to show ads, measure them and prevent fraud.</p>
+    <p>In the European Economic Area, the UK and Switzerland, the game first shows Google’s consent form, before any ad network starts. If you agree to personalized ads there, the ad networks may use your data, including your Advertising ID, to choose ads for you. If you don’t agree, you get non-personalized ads, and you can change your answer at any time in <strong>Settings › PRIVACY › Ad privacy choices</strong>. Everywhere else, all ads are non-personalized: the game tells the ad service it has no consent for personalized ads and that your data may not be sold, and the ad networks use your Advertising ID only to show, count and check ads, not to build a profile of you. You can reset or delete your Advertising ID in Android’s settings (Settings › Privacy › Ads, or Google › Ads). You may still see ads about other apps and games, chosen from things like your region and the game, not from a profile of you.</p>
     <h3>The Full Game (Google Play)</h3>
     <p>The Full Game is a one-time purchase that opens every city and gives unlimited hints. Google Play takes the payment; we never see your card or bank details. Google Play gives us a record of the order (such as the order number, product, price, date and country) so we can handle refunds and tax.</p>
     <p>The in-game purchase code, Unity IAP from Unity Technologies, checks and restores your purchase. It may collect data such as an approximate region, purchase history, device and other identifiers, and diagnostic data about how the purchase code runs.</p>
